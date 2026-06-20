@@ -1,0 +1,19 @@
+Sistema operativo:
+Es el software principal del computador o servidor.
+Administra los recursos del sistema y permite ejecutar aplicaciones como Node.js.
+
+Node.js:
+Es un entorno de ejecución para JavaScript.
+Permite ejecutar aplicaciones del lado del servidor fuera del navegador.
+
+Aplicación server.js:
+Contiene el código del servidor web.
+Define las rutas y respuestas que recibirán los usuarios.
+
+Puerto:
+Es un punto de comunicación utilizado por el servidor.
+Permite recibir solicitudes en una dirección específica, como el puerto 3000.
+
+Logs:
+Son registros de eventos y actividades del servidor.
+Ayudan a monitorear el funcionamiento y detectar errores.
